@@ -1,0 +1,5 @@
+langchain
+openai
+gradio
+pydantic
+python-dotenv
