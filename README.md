@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # 🧠 CogniLearn AI
 ### *State-of-the-Art Autonomous Adaptive Learning Ecosystem*
@@ -75,7 +75,7 @@ graph TD;
 Require Python 3.10 or higher. We highly recommend using a virtual environment.
 
 ```bash
-git clone https://github.com/m-shamim09/CogniLearn-AI
+git clone https://github.com/taha-codes09/CogniLearn-AI
 cd CogniLearn-AI
 
 # Create virtual environment

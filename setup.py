@@ -1,4 +1,4 @@
-"""
+﻿"""
 EduGPT — Package Setup
 """
 from pathlib import Path
@@ -18,7 +18,7 @@ setup(
     long_description=(BASE_DIR / "README.md").read_text(encoding="utf-8"),
     long_description_content_type="text/markdown",
     author="Wajiz",
-    author_email="wajiz.pk@gmail.com",
+    author_email="taha.coder.work@gmail.com",
     url="https://github.com/wajiz/EduGPT",
     python_requires=">=3.10",
     packages=find_namespace_packages(),
